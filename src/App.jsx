@@ -1,12 +1,13 @@
 import React, { useState } from "react";
 import "./App.css";
-import logo from "./images/logo.WebP";
 import hundredislands from "./images/image1.jpg";
 import lingayengulf from "./images/lingayen_gulf.jpg";
 import manaoag from "./images/manaoag.jpg";
 import st_vincent from "./images/st_vincent.jpg";
 import Button from "./components/atoms/Button";
 import SearchBar from "./components/molecules/SearchBar";
+
+const logo = `${import.meta.env.BASE_URL}favicon.svg`;
 
 const MenuIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b1b22" strokeWidth="2">
@@ -126,7 +127,7 @@ function SiteDrawer({ site, onClose }) {
 
 function HomeView({ setActiveTab }) {
   return (
-    <section className="hero fade-in" style={{ backgroundImage: `url(${hundredislands})` }}>
+    <section className="hero fade-in">
       <div className="hero-inner">
         
         <h1>Explore the Beauty of Pangasinan</h1>
@@ -218,7 +219,7 @@ function ContactView() {
             Message
             <textarea required rows="4" value={message} onChange={(e) => setMessage(e.target.value)} placeholder="How can we help you?" />
           </label>
-          <Button variant="primary" className="form-submit">Send Message</Button>
+          <Button variant="primary" className="form-submit" type="submit">Send Message</Button>
         </form>
       )}
     </div>
@@ -288,7 +289,10 @@ export default function App() {
           <SearchBar value={searchQuery} onChange={handleSearch} />
         </header>
 
-        <main className="content">
+        <main
+          className={`content page-background ${activeTab === "Home" ? "" : "page-background-blurred"}`}
+          style={{ "--page-image": `url(${hundredislands})` }}
+        >
           {activeTab === "Home" && <HomeView setActiveTab={setActiveTab} />}
 
           {activeTab === "Heritage Sites" && (

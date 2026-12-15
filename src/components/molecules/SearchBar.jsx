@@ -4,7 +4,7 @@ import SearchIcon from "./SearchIcon";
 
 export default function SearchBar({ value, onChange, placeholder = "Search heritage sites..." }) {
   return (
-    <div className="search-bar">
+    <div className="search-box">
       <span className="search-icon" aria-hidden="true">
         <SearchIcon />
       </span>

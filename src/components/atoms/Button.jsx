@@ -6,6 +6,7 @@ export default function Button({
   active = false,
   className = "",
   children,
+  type = "button",
   ...rest
 }) {
   const variantClass =
@@ -23,7 +24,7 @@ export default function Button({
     .join(" ");
 
   return (
-    <button className={classes} {...rest}>
+    <button type={type} className={classes} {...rest}>
       {children}
     </button>
   );

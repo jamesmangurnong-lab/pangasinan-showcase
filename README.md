@@ -1,10 +1,10 @@
 # Pangasinan Heritage Digital
 
-**Student Name:** Princess Mae Manangan
+**Student Name:** James Carl Mangurnong
 
 **Selected Framework:** REACT
 
-**Live Website:** https://princess-mae.github.io/pangasinan-digital/
+**Live Website:**
 
 ---
 
