@@ -2,18 +2,18 @@
 
 **Student Name:** James Carl Mangurnong
 
-**Selected Framework:** REACT
+**Selected Framework:** React
 
-**Live Website:**
+**Live Website:** https://jamesmangurnong-lab.github.io/pangasinan-showcase/
 
 ---
 
 ## About
 
-A React web application showcasing heritage sites across Pangasinan —
-including the Hundred Islands, Bolinao Lighthouse,
- — built using Brad Frost's Atomic Design methodology (atoms,
-molecules, and organisms).
+A React web application showcasing heritage sites across Pangasinan,
+including the Hundred Islands, Bolinao Lighthouse, and more. It is built
+using Brad Frost's Atomic Design methodology (atoms, molecules, and
+organisms).
 
 ## Features
 
@@ -45,3 +45,13 @@ deployment.
 Builds and publishes the app to GitHub Pages.
 
 ## Project Structure (Atomic Design)
+
+```
+src/
+├── components/
+│   ├── atoms/        # Smallest UI pieces (Button, Input, Logo)
+│   ├── molecules/    # Atoms combined (SearchBar, SiteCard)
+│   └── organisms/    # Larger sections (Navbar, SiteGrid, Footer)
+├── App.js
+└── index.js
+```
